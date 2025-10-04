@@ -1,0 +1,4 @@
+Como almacenarias y accederias a la lista de tareas pendientes de un usuario? Una ArrayList<String>.
+Si estas creando un juego y necesitas llevar un registro de los puntajes de los jugadores, un HashMap<String, Integer> te salvaria la vida.
+Metodos importantes: sumar(int a, int b) para sumar numeros y saludo(String nombre) para saludar personalizadamente.
+Gracias al Ing. Edgar Nieto Zambrano aprendi las bases de la programacion.
